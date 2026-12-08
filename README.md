@@ -19,18 +19,25 @@ Live project links and short case studies.
 
 ## WordPress Projects (Live)
 
-1. https://occreva.com/
-2. https://nhcherbs.com/
-3. https://brimantibullytraining.com/
-4. https://blackbearybrokenbow.com/
-5. https://go.law/
-6. http://metahumanlabz.com/
-7. https://ronindistribution.com/
-8. https://syncrecovery.org/
-9. https://mantiseclabs.com/
-10. https://mysurgicalco.com/
-11. https://pegstim.getgoalsolutions.com/
-12. https://getgoalsolutions.com/
+1. https://bedrockbakers.com/
+2. https://www.claytonbiotech.com/
+3. https://usapublishershub.com/
+4. https://1stusatradinggroup.com/
+5. https://yourpsychespeaks.com/
+6. https://howellfootball.com/
+7. https://occreva.com/
+8. https://nhcherbs.com/
+9. https://brimantibullytraining.com/
+10. https://blackbearybrokenbow.com/
+11. https://go.law/
+12. http://metahumanlabz.com/
+13. https://ronindistribution.com/
+14. https://syncrecovery.org/
+15. https://mantiseclabs.com/
+16. https://mysurgicalco.com/
+17. https://pegstim.getgoalsolutions.com/
+18. https://getgoalsolutions.com/
+
 
 ---
 

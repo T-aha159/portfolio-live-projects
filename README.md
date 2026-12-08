@@ -44,6 +44,8 @@ Live project links and short case studies.
 ## Custom PHP Projects (Live)
 
 ### Pill Size Matter
-1. https://preneucr.getgoalsolutions.com/
+
+1.http://quiz.hoiagp.com/ 
 2. https://preneucr2.getgoalsolutions.com/
 3. https://whod.getgoalsolutions.com/
+4. https://preneucr.getgoalsolutions.com/
